@@ -1,1 +1,3 @@
-# Krishi-GPT
+# README.md
+
+# Placeholder content

@@ -1,0 +1,19 @@
+# requirements.txt
+
+# Placeholder content
+
+streamlit
+pandas
+matplotlib
+requests
+transformers
+torch
+spacy
+langdetect
+sentence-transformers
+whisper
+tts
+sqlite3
+fastapi
+scikit-learn
+xgboost
