@@ -1,0 +1,3 @@
+# stt.py
+
+# Placeholder content

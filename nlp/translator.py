@@ -1,0 +1,3 @@
+# translator.py
+
+# Placeholder content

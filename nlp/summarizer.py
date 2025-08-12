@@ -1,0 +1,3 @@
+# summarizer.py
+
+# Placeholder content

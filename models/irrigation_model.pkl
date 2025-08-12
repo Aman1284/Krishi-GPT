@@ -1,0 +1,3 @@
+# irrigation_model.pkl
+
+# Placeholder content
